@@ -1,0 +1,1086 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== GLOBAL STYLES ===== */
+:root {
+  --primary: #1e293b; /* spiritual */
+  --primary-light: #e2e8f0;
+  --secondary: #f59e0b; /* divine */
+  --secondary-light: #fef3c7;
+  --foreground: #5f7e6f;
+  --muted: #6b7280;
+  --card-bg: #ffffff;
+  --shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px -3px rgba(0,0,0,0.1);
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--foreground);
+  background-color: #fafafa;
+}
+
+/* ===== HEADER ===== */
+header {
+  background: url('../../images/pexels-tima-miroshnichenko-6860380.jpg') ;
+  color: rgb(168, 163, 163);
+  padding: 10px 20px;
+  text-shadow: #0f172a;
+
+}
+
+header h1 {
+  margin: 10;
+}
+
+/* ===== NAVIGATION ===== */
+nav ul.menu {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+nav ul.menu li a {
+  color: white;
+  text-decoration: none;
+}
+
+nav ul.menu li a:hover {
+  text-decoration: underline;
+}
+
+/* ===== BUTTONS ===== */
+.btn {
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-spiritual {
+  background: var(--primary);
+  color: white;
+}
+
+.btn-spiritual:hover {
+  background: #0f172a;
+}
+
+.btn-divine {
+  background: var(--secondary);
+  color: var(--foreground);
+}
+
+.btn-divine:hover {
+  background: #d97706;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid #e5e7eb;
+  color: var(--foreground);
+}
+
+.btn-outline:hover {
+  background: var(--primary-light);
+  color: var(--primary);
+}
+
+/* ===== CARDS ===== */
+.card {
+  background: var(--card-bg);
+  padding: 1.5rem;
+  margin: 1.5rem auto;
+  max-width: 800px;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.card h2, .card h3 {
+  margin-bottom: 0.8rem;
+  color: #222;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background-color: #222;
+  color: #bbb;
+  padding: 0.5rem;
+  text-align: center;
+  font-size: 0.75rem;
+}
+
+footer a {
+  color: #f39c12;
+  text-decoration: none;
+  margin: 0 3px;
+}
+
+footer a:hover {
+  color: #fff;
+}
+/* === General Section Styling === */
+.section {
+  padding: 4rem 1rem;
+  background: #f9fafb;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.section-header h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #222;
+}
+
+.section-header p {
+  color: #555;
+  max-width: 700px;
+  margin: 0.5rem auto 0;
+}
+
+/* === Grid Layout === */
+.grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .md\:grid-cols-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .lg\:grid-cols-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* === Card Styles === */
+.card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  gap: 0.75rem;
+}
+
+.card-title {
+  font-weight: 600;
+  color: #222;
+}
+
+/* === Program Icon Styles === */
+.program-icon {
+  width: 45px;
+  height: 45px;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.program-icon-spiritual {
+  background: #f3e8ff;
+  color: #6b21a8;
+}
+
+.program-icon-divine {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.program-icon-sacred {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+/* === Card Content === */
+.card-content {
+  padding: 1rem;
+  flex-grow: 1;
+}
+
+.program-details {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.text-foreground {
+  color: #333;
+}
+
+.text-muted {
+  color: #777;
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* === Buttons === */
+.btn {
+  display: inline-block;
+  padding: 0.6rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  text-align: center;
+  transition: 0.2s ease, color 0.2s ease;
+}
+
+.btn-outline {
+  border: 1px solid #ccc;
+  background: transparent;
+  color: #333;
+}
+
+.btn-outline:hover {
+  background: #f3f3f3;
+}
+
+.btn-spiritual {
+  background: #6b21a8;
+  color: white;
+}
+
+.btn-spiritual:hover {
+  background: #581c87;
+}
+
+.btn-divine {
+  background: #0369a1;
+  color: white;
+}
+
+.btn-divine:hover {
+  background: #024873;
+}
+
+.btn-lg {
+  font-size: 1rem;
+  padding: 0.8rem 1.4rem;
+}
+
+.btn-sm {
+  font-size: 0.8rem;
+  padding: 0.5rem 1rem;
+}
+
+/* === Utility Classes === */
+.mb-4 { margin-bottom: 1rem; }
+.mb-8 { margin-bottom: 2rem; }
+.mb-16 { margin-bottom: 4rem; }
+.mt-12 { margin-top: 3rem; }
+.font-semibold { font-weight: 600; }
+.text-xl { font-size: 1.25rem; }
+.text-lg { font-size: 1.125rem; }
+.text-2xl { font-size: 1.5rem; }
+.w-full { width: 100%; }
+.card {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 1000px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.btn {
+    background: #4CAF50;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+input, textarea {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 8px;
+    margin-top: 5px;
+}
+/* Programs Section */
+#programs {
+  background-color: #f8f9fa;
+  padding: 4rem 0;
+}
+
+/* Cards */
+.program-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  height: 100%;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin-bottom: 1.5rem;
+}
+
+.program-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Card Header */
+.card-header {
+  padding: 1.5rem;
+  text-align: center;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.card-title {
+  font-size: 1.25rem;
+  margin: 0.5rem 0;
+  color: #1e293b;
+}
+
+/* Card Content */
+.card-content {
+  padding: 1.5rem;
+}
+
+/* Program Icons */
+.program-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  margin: 0 auto 1rem;
+}
+
+.program-icon-spiritual {
+  background-color: rgba(30, 41, 59, 0.1);
+  color: #1e293b;
+}
+
+.program-icon-divine {
+  background-color: rgba(245, 158, 11, 0.1);
+  color: #f59e0b;
+}
+
+.program-icon-sacred {
+  background-color: rgba(99, 102, 241, 0.1);
+  color: #6366f1;
+}
+
+/* Program Details */
+.program-details {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  color: #4b5563;
+  font-size: 0.9rem;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+  cursor: pointer;
+}
+
+.btn-outline {
+  background: transparent;
+  border-color: #e5e7eb;
+  color: #1e293b;
+}
+
+.btn-outline:hover {
+  background: #f1f5f9;
+}
+
+.btn-spiritual {
+  background: #1e293b;
+  color: white;
+}
+
+.btn-spiritual:hover {
+  background: #0f172a;
+}
+
+.btn-divine {
+  background: #f59e0b;
+  color: white;
+}
+
+.btn-divine:hover {
+  background: #d97706;
+}
+
+.btn-sm {
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+}
+
+.btn-lg {
+  padding: 1rem 2rem;
+  font-size: 1.125rem;
+}
+
+/* Section Header */
+.section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.section-header h2 {
+  font-size: 2.25rem;
+  color: #1e293b;
+  margin-bottom: 1rem;
+}
+
+.section-header p {
+  color: #64748b;
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+/* Grid Layout */
+.grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.grid-cols-1 {
+  grid-template-columns: repeat(1, 1fr);
+}
+
+/* Text Utilities */
+.text-center {
+  text-align: center;
+}
+
+.text-2xl {
+  font-size: 1.5rem;
+}
+
+.font-semibold {
+  font-weight: 600;
+}
+
+.text-spiritual {
+  color: #1e293b;
+}
+
+.text-divine {
+  color: #f59e0b;
+}
+
+.text-muted {
+  color: #64748b;
+}
+
+/* Spacing Utilities */
+.mb-4 {
+  margin-bottom: 1rem;
+}
+
+.mb-8 {
+  margin-bottom: 2rem;
+}
+
+.mb-16 {
+  margin-bottom: 4rem;
+}
+
+.mt-12 {
+  margin-top: 3rem;
+}
+
+/* Responsive Grid */
+@media (min-width: 768px) {
+  .md\:grid-cols-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .md\:grid-cols-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .lg\:grid-cols-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Full Width Button */
+.w-full {
+  width: 100%;
+}
+/* ===== Base Styles ===== */
+body {
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f8f9fa;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ===== Card Styles ===== */
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  margin: 2rem auto;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h2, .card h3 {
+  color: #1e293b;
+  margin-bottom: 1rem;
+}
+
+/* ===== Event List Styles ===== */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  padding: 1rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+li:last-child {
+  border-bottom: none;
+}
+
+.muted {
+  color: #64748b;
+  font-size: 0.9rem;
+  margin-top: 0.3rem;
+}
+
+/* ===== Section Patterns ===== */
+.pattern-section {
+  padding: 4rem 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.pattern-light {
+  background-color: white;
+}
+
+.pattern-gradient {
+  background: linear-gradient(135deg, #f59e0b 0%, #6366f1 100%);
+  color: white;
+}
+
+.pattern-image {
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+              url('../../images/pexels-pixabay-54333.jpg') center/cover no-repeat;
+  color: white;
+}
+
+.section-img {
+  max-width: 100%;
+  border-radius: 8px;
+  margin-top: 2rem;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+}
+
+/* ===== Image Sections ===== */
+/* Hero Image Section */
+.hero-image {
+  height: 60vh;
+  background: url('../../images/pexels-tima-miroshnichenko-6860380.jpg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  position: relative;
+}
+
+.hero-image::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  padding: 0 20px;
+}
+
+/* Testimonial Image Section */
+.testimonial-section {
+  background: url('images/testimonial-bg.jpg') center/cover fixed;
+  padding: 4rem 0;
+  color: white;
+  text-align: center;
+}
+
+/* Gallery Section */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+  padding: 2rem 0;
+}
+
+.gallery-item {
+  height: 200px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.gallery-item:hover {
+  transform: scale(1.03);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ===== Footer Styles ===== */
+.footer {
+  background-color: #1e293b;
+  color: white;
+  padding: 3rem 0 1rem;
+}
+
+.footer a {
+  color: #e2e8f0;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer a:hover {
+  color: #f59e0b;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: white;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  font-weight: 600;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.btn-divine {
+  background: #f59e0b;
+  color: white;
+  border: 2px solid transparent;
+}
+
+.btn-divine:hover {
+  background: #d97706;
+}
+
+/* ===== Responsive Grid ===== */
+.grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.grid-cols-1 {
+  grid-template-columns: repeat(1, 1fr);
+}
+
+@media (min-width: 768px) {
+  .md\:grid-cols-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .md\:grid-cols-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* ===== Typography ===== */
+h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #1e293b;
+}
+
+.pattern-gradient h2,
+.pattern-image h2 {
+  color: white;
+}
+
+.text-lg {
+  font-size: 1.125rem;
+}
+
+/* ===== Spacing Utilities ===== */
+.py-12 {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+.mb-4 {
+  margin-bottom: 1rem;
+}
+
+.mb-6 {
+  margin-bottom: 1.5rem;
+}
+
+.mt-6 {
+  margin-top: 1.5rem;
+}
+/* Section Wrapper */
+.section {
+    padding: 60px 20px;
+    background-color: #f9f9f9;
+    font-family: Arial, sans-serif;
+}
+
+/* Section Header */
+.section-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-header h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.section-header p {
+    color: #666;
+    font-size: 1rem;
+}
+
+/* Grid Layout for Departments */
+.departments-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Department Card */
+.department-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.department-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+/* Icon Styling */
+.department-icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+/* Title & Description */
+.department-title {
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.department-description {
+    font-size: 0.95rem;
+    color: #555;
+}
+/* Daily Devotion Section */
+#devotion {
+  padding: 4rem 0;
+  background-color: #f8fafc;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* Section Header */
+.section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.section-icon {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.section-header h2 {
+  font-size: 2.25rem;
+  color: #1e293b;
+  margin-bottom: 0.5rem;
+}
+
+.section-header p {
+  color: #64748b;
+  font-size: 1.125rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Devotion Card */
+.devotion-card {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  margin-bottom: 2rem;
+}
+
+.card-header {
+  padding: 2rem;
+  text-align: center;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.card-header .flex {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.card-title {
+  font-size: 1.75rem;
+  color: #1e293b;
+  margin-bottom: 0;
+}
+
+.text-muted {
+  color: #64748b;
+}
+
+.card-content {
+  padding: 2rem;
+}
+
+/* Devotion Sections */
+.devotion-verse {
+  font-size: 1.5rem;
+  line-height: 1.6;
+  color: #1e293b;
+  margin-bottom: 1rem;
+  font-style: italic;
+}
+
+.devotion-reference {
+  display: block;
+  color: #f59e0b;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.devotion-reflection {
+  background-color: #f8fafc;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin: 2rem 0;
+}
+
+.devotion-reflection h4 {
+  color: #1e293b;
+  margin-bottom: 1rem;
+}
+
+.text-foreground {
+  color: #334155;
+  line-height: 1.7;
+}
+
+.devotion-prayer {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border-left: 4px solid #f59e0b;
+  margin: 2rem 0;
+}
+
+.devotion-prayer h5 {
+  color: #1e293b;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+  gap: 0.5rem;
+}
+
+.btn-spiritual {
+  background-color: #1e293b;
+  color: white;
+}
+
+.btn-spiritual:hover {
+  background-color: #0f172a;
+}
+
+.btn-outline {
+  background: transparent;
+  border-color: #e2e8f0;
+  color: #1e293b;
+}
+
+.btn-outline:hover {
+  background: #f1f5f9;
+}
+
+.btn-divine {
+  background-color: #f59e0b;
+  color: white;
+}
+
+.btn-divine:hover {
+  background-color: #d97706;
+}
+
+.btn-lg {
+  padding: 1rem 2rem;
+  font-size: 1.125rem;
+}
+
+/* Button Group */
+.flex {
+  display: flex;
+  gap: 1rem;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+/* Subscribe Section */
+.text-center {
+  text-align: center;
+}
+
+.mt-8 {
+  margin-top: 2rem;
+}
+
+.mb-4 {
+  margin-bottom: 1rem;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .section-header h2 {
+    font-size: 1.75rem;
+  }
+  
+  .devotion-verse {
+    font-size: 1.25rem;
+  }
+  
+  .flex {
+    flex-direction: column;
+  }
+  
+  .card-header,
+  .card-content {
+    padding: 1.5rem;
+  }
+}
